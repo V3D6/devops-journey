@@ -12,4 +12,7 @@
 - [ ] День 2: Linux для DevOps# devops-journey
 Roadmap devops
 
+ HEAD
 Версия от разработчика № 2
+
+Версия от разработчика № 1 feature/conflict-test
