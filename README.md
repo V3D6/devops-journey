@@ -11,3 +11,5 @@
 - [x] День 1: Настроил Git и GitHub
 - [ ] День 2: Linux для DevOps# devops-journey
 Roadmap devops
+
+Версия от разработчика № 1
