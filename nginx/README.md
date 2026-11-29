@@ -30,3 +30,5 @@ sudo tail -f /var/log/nginx/access.log
 sudo tail -f /var/log/nginx/error.log
 ```
 Git практикум: изучение системы контроля версий.
+
+Практика: создание первого Pull Request.
